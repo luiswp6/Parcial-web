@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro Exitoso</title>
+    <style>
+        /* Fondo general con degradado */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #333;
+        }
+
+        /* Contenedor central */
+        .success-box {
+            background: #fff;
+            padding: 50px 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            animation: fadeIn 0.8s ease;
+            width: 400px;
+        }
+
+        h1 {
+            color: #2ecc71;
+            font-size: 24px;
+            margin-bottom: 20px;
+            animation: pop 0.6s ease;
+        }
+
+        p {
+            color: #555;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        a {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        a:hover {
+            transform: scale(1.05);
+            background: linear-gradient(135deg, #5a0fb8, #1d63e3);
+        }
+
+        /* Animaciones */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pop {
+            0% { transform: scale(0.8); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Check animado */
+        .checkmark {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: inline-block;
+            border: 5px solid #2ecc71;
+            position: relative;
+            margin-bottom: 20px;
+            animation: pop 0.6s ease;
+        }
+
+        .checkmark::after {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 35px;
+            width: 20px;
+            height: 40px;
+            border-right: 5px solid #2ecc71;
+            border-bottom: 5px solid #2ecc71;
+            transform: rotate(45deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="success-box">
+        <div class="checkmark"></div>
+        <h1>¡Registro completado con éxito!</h1>
+        <p>El estudiante ha sido registrado correctamente.</p>
+        <a href="/">Volver al formulario</a>
+    </div>
+
+    <script>
+        // Efecto sutil de entrada y mensaje de confirmación
+        window.addEventListener('load', () => {
+            console.log("✅ Registro completado correctamente");
+        });
+    </script>
+</body>
+</html>
